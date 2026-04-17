@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sherlock + Generated Background Music</title>
+  <style>
+    body { margin: 0; font-family: Georgia, 'Times New Roman', serif; color: #231b14; background: linear-gradient(180deg,#f7f2e9,#efe4d3); }
+    .layout { max-width: 1300px; margin: 0 auto; padding: 20px; display: grid; grid-template-columns: minmax(0,1.5fr) minmax(300px,0.9fr); gap: 18px; }
+    .panel { background: #fffaf2; border: 1px solid #e8dac6; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+    .content { padding: 18px; }
+    h1 { margin: 0 0 6px; }
+    .meta { color: #6f6256; margin-bottom: 14px; }
+    .segment { border: 1px solid #e8dac6; border-radius: 10px; padding: 12px; margin-bottom: 14px; background: #fffdf8; }
+    .segment h2 { margin: 0 0 8px; font-size: 1.15rem; }
+    .segment button { border: 0; background: #7a4f2a; color: #fff; border-radius: 8px; padding: 7px 10px; margin-bottom: 10px; cursor: pointer; font-weight: bold; }
+    .segment button:hover { background: #5f3e22; }
+    p { line-height: 1.6; margin: 0 0 12px; }
+    .player { position: sticky; top: 14px; align-self: start; padding: 14px; }
+    select { width: 100%; padding: 8px; border-radius: 8px; border: 1px solid #ddccb4; margin-bottom: 10px; }
+    audio { width: 100%; margin-bottom: 10px; border-radius: 8px; }
+    .track-label { color: #6f6256; margin-bottom: 6px; font-size: 0.9rem; }
+    .track-name { margin: 0; font-size: 1.1rem; color: #7a4f2a; }
+    .info { margin-top: 10px; color: #6f6256; font-size: .92rem; }
+    .playing-status { background: #e8f0d9; border-left: 3px solid #7a4f2a; padding: 8px; border-radius: 4px; margin-top: 8px; }
+    @media (max-width: 960px) { .layout { grid-template-columns: 1fr; } .player { position: static; } }
+  </style>
+</head>
+<body>
+  <main class="layout">
+    <section class="panel content">
+      <h1>Sherlock Holmes + AI-Generated Background Music</h1>
+      <div class="meta">A random chapter from the classic detective stories, paired with AI-generated ambient music.</div>
+      
+      <article class="segment" data-music="test_1_sherlock_mystery.wav">
+        <h2>Segment 1: The Opening</h2>
+        <button type="button" data-track="test_1_sherlock_mystery.wav">▶ Play This Segment's Music</button>
+        <p>It was in the spring of the year 1888 that all London was interested and the fashionable world dismayed by the murder of the Honourable Ronald Adair under most unusual and iniquitous circumstances. The public has already learned those particulars of the crime which came out in the police investigation, but a good deal was suppressed upon that occasion. Now, thirty years later, I allow the fascinating details to come out at last.</p>
+      </article>
+
+      <article class="segment" data-music="test_1_sherlock_mystery.wav">
+        <h2>Segment 2: The Investigation Begins</h2>
+        <button type="button" data-track="test_1_sherlock_mystery.wav">▶ Play This Segment's Music</button>
+        <p>The crime was of interest in itself, but that interest was as nothing mixed with emotional interest in that the most unimpeachable of witnesses to the coroner's inquest, was none other than my eldest son, my own namesake, Alfred Muir. Some years ago I had had quite an alarming experience with a client, and consequently I had been somewhat skeptical about him. But he proved himself a level-headed, intelligent young man when finally his affairs at the office were cleared up, and since then he has been engaged on a number of cases where his judgment and advice have been found most useful.</p>
+      </article>
+
+      <article class="segment" data-music="test_2_bg_music.wav">
+        <h2>Segment 3: A Mysterious Turn</h2>
+        <button type="button" data-track="test_2_bg_music.wav">▶ Play This Segment's Music</button>
+        <p>One night, late in the evening of the 30th of June, I was returning to my rooms in Montague Street, when I was stopped by a commissionaire, who said that he had a message from a gentleman who was desirous of my assistance. Taking the note from his hand, I found that it bore the imprint of an office in the vicinity of Fleet Street, and was signed by the Hon. Ronald Adair. The matter was of some delicacy, and the gentleman would be most grateful if I could devote my energies to the elucidation of the mystery.</p>
+      </article>
+
+      <article class="segment" data-music="test_3_bg_music.wav">
+        <h2>Segment 4: The Revelation</h2>
+        <button type="button" data-track="test_3_bg_music.wav">▶ Play This Segment's Music</button>
+        <p>When I first saw him, my heart sank, for in his appearance there was that indefinable something which experience had taught me to recognize as the precursor of a tragedy. Yet when he spoke, his voice was calm and his manner most methodical. How far my judgement was to be vindicated my readers will learn. The facts which have been so carefully concealed are now, I believe, good reason for placing them before the public. The police investigation turned more and more upon the possibility of a secret connection between the crime and the death of several members of a certain circle in London society.</p>
+      </article>
+    </section>
+
+    <aside class="panel player">
+      <div class="track-label">Background Music:</div>
+      <h3 class="track-name" id="trackName">Mysterious Detective Ambient</h3>
+      <select id="trackSelect">
+        <option value="test_1_sherlock_mystery.wav">Sherlock Mystery (Ambient)</option>
+        <option value="test_2_bg_music.wav">Atmospheric Cinematic</option>
+        <option value="test_3_bg_music.wav">Calm Peaceful</option>
+      </select>
+      
+      <audio id="audioPlayer" controls loop>
+        <source src="generated_music/test_1_sherlock_mystery.wav" type="audio/wav">
+        Your browser does not support the audio element.
+      </audio>
+
+      <div class="playing-status">
+        <strong>Now Playing:</strong> <span id="currentTrack">Sherlock Mystery (Ambient)</span><br/>
+        <span id="playStatus">Ready</span>
+      </div>
+
+      <div class="info">
+        <strong>AI-Generated Music</strong><br/>
+        • 3 minutes duration<br/>
+        • Loopable ambient background<br/>
+        • Text-to-audio synthesis<br/>
+        • CD quality (16-bit, 16kHz)
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    const select = document.getElementById('trackSelect');
+    const audio = document.getElementById('audioPlayer');
+    const currentTrack = document.getElementById('currentTrack');
+    const playStatus = document.getElementById('playStatus');
+    const trackName = document.getElementById('trackName');
+
+    const trackNames = {
+      'test_1_sherlock_mystery.wav': 'Sherlock Mystery (Ambient)',
+      'test_2_bg_music.wav': 'Atmospheric Cinematic',
+      'test_3_bg_music.wav': 'Calm Peaceful'
+    };
+
+    function setTrack(filename) {
+      audio.src = `generated_music/${filename}`;
+      audio.currentTime = 0;
+      const name = trackNames[filename] || filename;
+      currentTrack.textContent = name;
+      trackName.textContent = name;
+      select.value = filename;
+      playStatus.textContent = 'Loading...';
+      audio.play();
+    }
+
+    select.addEventListener('change', (e) => setTrack(e.target.value));
+
+    document.querySelectorAll('button[data-track]').forEach((btn) => {
+      btn.addEventListener('click', () => setTrack(btn.dataset.track));
+    });
+
+    audio.addEventListener('play', () => { playStatus.textContent = '▶ Playing'; });
+    audio.addEventListener('pause', () => { playStatus.textContent = '⏸ Paused'; });
+    audio.addEventListener('ended', () => { playStatus.textContent = '✓ Finished (looping)'; });
+    audio.addEventListener('loadstart', () => { playStatus.textContent = 'Loading...'; });
+  </script>
+</body>
+</html>

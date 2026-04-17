@@ -1,0 +1,37 @@
+[
+  {
+    "id": "foundation",
+    "label": "Foundation Drone",
+    "file": "generated_music/warbreaker_prologue_working_final_layer_foundation.mp3",
+    "bytes": 11502318,
+    "prompt": "[Genre: Chill Casual Fantasy] [Tempo: 104 BPM] [Mood: immersive, clear, musical, natural] [Instrumentation: Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer focus: deep evolving low drone and dark harmonic bed.] [Mix: clean stereo mix, natural dynamics, no over-compression, no distortion, clear low-end separation] Compose one layer for a chapter-wide vertical remix score for 'Warbreaker: Prologue Working Final'. This layer must align perfectly with the other layers in tempo, phrasing, and harmonic center. Duration around 180 seconds, loop-friendly, instrumental only, no vocals, no abrupt ending. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  },
+  {
+    "id": "pulse",
+    "label": "Pulse Bass",
+    "file": "generated_music/warbreaker_prologue_working_final_layer_pulse.mp3",
+    "bytes": 11502318,
+    "prompt": "[Genre: Chill Casual Fantasy] [Tempo: 104 BPM] [Mood: immersive, clear, musical, natural] [Instrumentation: Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer focus: subtle low pulse and bass ostinato, restrained and steady.] [Mix: clean stereo mix, natural dynamics, no over-compression, no distortion, clear low-end separation] Compose one layer for a chapter-wide vertical remix score for 'Warbreaker: Prologue Working Final'. This layer must align perfectly with the other layers in tempo, phrasing, and harmonic center. Duration around 180 seconds, loop-friendly, instrumental only, no vocals, no abrupt ending. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  },
+  {
+    "id": "motif",
+    "label": "Motif Lead",
+    "file": "generated_music/warbreaker_prologue_working_final_layer_motif.mp3",
+    "bytes": 11502318,
+    "prompt": "[Genre: Chill Casual Fantasy] [Tempo: 104 BPM] [Mood: immersive, clear, musical, natural] [Instrumentation: Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer focus: short descending motif on felt piano and airy synth lead.] [Mix: clean stereo mix, natural dynamics, no over-compression, no distortion, clear low-end separation] Compose one layer for a chapter-wide vertical remix score for 'Warbreaker: Prologue Working Final'. This layer must align perfectly with the other layers in tempo, phrasing, and harmonic center. Duration around 180 seconds, loop-friendly, instrumental only, no vocals, no abrupt ending. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  },
+  {
+    "id": "rhythm",
+    "label": "Rhythm Engine",
+    "file": "generated_music/warbreaker_prologue_working_final_layer_rhythm.mp3",
+    "bytes": 11502318,
+    "prompt": "[Genre: Chill Casual Fantasy] [Tempo: 104 BPM] [Mood: immersive, clear, musical, natural] [Instrumentation: Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer focus: soft-to-medium cinematic percussion texture and ticking rhythm.] [Mix: clean stereo mix, natural dynamics, no over-compression, no distortion, clear low-end separation] Compose one layer for a chapter-wide vertical remix score for 'Warbreaker: Prologue Working Final'. This layer must align perfectly with the other layers in tempo, phrasing, and harmonic center. Duration around 180 seconds, loop-friendly, instrumental only, no vocals, no abrupt ending. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  },
+  {
+    "id": "impact",
+    "label": "Impact Layer",
+    "file": "generated_music/warbreaker_prologue_working_final_layer_impact.mp3",
+    "bytes": 11502318,
+    "prompt": "[Genre: Chill Casual Fantasy] [Tempo: 104 BPM] [Mood: immersive, clear, musical, natural] [Instrumentation: Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer focus: sparse metallic hits and low action accents for peaks.] [Mix: clean stereo mix, natural dynamics, no over-compression, no distortion, clear low-end separation] Compose one layer for a chapter-wide vertical remix score for 'Warbreaker: Prologue Working Final'. This layer must align perfectly with the other layers in tempo, phrasing, and harmonic center. Duration around 180 seconds, loop-friendly, instrumental only, no vocals, no abrupt ending. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  }
+]

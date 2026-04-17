@@ -1,0 +1,11 @@
+# Python environments and caches
+.venv/
+.venv312/
+__pycache__/
+**/__pycache__/
+
+# Local logs
+*.log
+
+# Legacy large dataset/repo snapshot (too large for normal Git push)
+archive/2026-03-30_legacy/MusicSem/

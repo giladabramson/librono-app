@@ -1,0 +1,37 @@
+[
+  {
+    "id": "foundation",
+    "label": "Foundation Drone",
+    "file": "generated_music/warbreaker_prologue_chill_casual_layer_foundation.mp3",
+    "bytes": 11502318,
+    "prompt": "Compose a single chapter-wide medieval fantasy music layer for 'Warbreaker: Chill Casual Adaptive Score'. This is one stem of a vertical remix system and must align with other layers at identical tempo and phrasing. Style profile: Chill Casual Fantasy. Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer role: deep evolving low drone and dark harmonic bed. Requirements: instrumental only, no vocals, exactly around 180 seconds, seamless loop, consistent key center and motif compatibility, no abrupt intro, no abrupt ending, background-friendly mix. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  },
+  {
+    "id": "pulse",
+    "label": "Pulse Bass",
+    "file": "generated_music/warbreaker_prologue_chill_casual_layer_pulse.mp3",
+    "bytes": 11502318,
+    "prompt": "Compose a single chapter-wide medieval fantasy music layer for 'Warbreaker: Chill Casual Adaptive Score'. This is one stem of a vertical remix system and must align with other layers at identical tempo and phrasing. Style profile: Chill Casual Fantasy. Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer role: subtle low pulse and bass ostinato, restrained and steady. Requirements: instrumental only, no vocals, exactly around 180 seconds, seamless loop, consistent key center and motif compatibility, no abrupt intro, no abrupt ending, background-friendly mix. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  },
+  {
+    "id": "motif",
+    "label": "Motif Lead",
+    "file": "generated_music/warbreaker_prologue_chill_casual_layer_motif.mp3",
+    "bytes": 11502318,
+    "prompt": "Compose a single chapter-wide medieval fantasy music layer for 'Warbreaker: Chill Casual Adaptive Score'. This is one stem of a vertical remix system and must align with other layers at identical tempo and phrasing. Style profile: Chill Casual Fantasy. Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer role: short descending motif on felt piano and airy synth lead. Requirements: instrumental only, no vocals, exactly around 180 seconds, seamless loop, consistent key center and motif compatibility, no abrupt intro, no abrupt ending, background-friendly mix. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  },
+  {
+    "id": "rhythm",
+    "label": "Rhythm Engine",
+    "file": "generated_music/warbreaker_prologue_chill_casual_layer_rhythm.mp3",
+    "bytes": 11502318,
+    "prompt": "Compose a single chapter-wide medieval fantasy music layer for 'Warbreaker: Chill Casual Adaptive Score'. This is one stem of a vertical remix system and must align with other layers at identical tempo and phrasing. Style profile: Chill Casual Fantasy. Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer role: soft-to-medium cinematic percussion texture and ticking rhythm. Requirements: instrumental only, no vocals, exactly around 180 seconds, seamless loop, consistent key center and motif compatibility, no abrupt intro, no abrupt ending, background-friendly mix. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  },
+  {
+    "id": "impact",
+    "label": "Impact Layer",
+    "file": "generated_music/warbreaker_prologue_chill_casual_layer_impact.mp3",
+    "bytes": 11502318,
+    "prompt": "Compose a single chapter-wide medieval fantasy music layer for 'Warbreaker: Chill Casual Adaptive Score'. This is one stem of a vertical remix system and must align with other layers at identical tempo and phrasing. Style profile: Chill Casual Fantasy. Warm, relaxed fantasy underscore with acoustic and organic colors: nylon guitar, soft piano, light hand percussion, brushed frame drum, upright bass, airy woodwinds, and gentle room ambience. Layer role: sparse metallic hits and low action accents for peaks. Requirements: instrumental only, no vocals, exactly around 180 seconds, seamless loop, consistent key center and motif compatibility, no abrupt intro, no abrupt ending, background-friendly mix. No electric guitar distortion. No aggressive rock drums. No harsh synth leads."
+  }
+]

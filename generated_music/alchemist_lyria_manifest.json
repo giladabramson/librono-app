@@ -1,0 +1,41 @@
+[
+  {
+    "id": "seg1",
+    "title": "Golden Discovery to Violet Omen",
+    "text": "Caelum held the vial of liquid sunlight to the arched window, watching golden swirls turn in a slow, hypnotic waltz. The laboratory breathed lavender, parchment, and hard-earned calm. Then a shadow detached from the velvet drapes, and the gold did not fade, it curdled into bruised violet. The hum became a low vibration, and something sharp began scraping stone in the silence.",
+    "emotion": "Serene wonder transitioning to subtle dread and unease",
+    "bpm": 82,
+    "instrumentation": "Evolving synth pads creating a warm, shimmering bed, delicate felt piano arpeggios, gradually introducing low cello drones and sub bass pulses. Subtle, unsettling metallic textures for the shift.",
+    "style": "Dark ethereal cinematic ambient with a clear two-part structure: initial calm and wonder, then a gradual descent into quiet tension and foreboding.",
+    "continuity_note": "This cue introduces the suite's initial state of calm discovery and the first subtle hint of an encroaching, unsettling presence, incorporating the three-note descending motif as the mood shifts.",
+    "lyria_prompt": "Connected suite anchor: dark ethereal cinematic ambient, tempo around 82 BPM, shared palette evolving synth pads, felt piano, low cello drones, sub bass pulses, soft metallic textures, motif: three-note descending motif reappears in each cue. A 3-minute seamless, instrumental loop. Begin with a serene, shimmering atmosphere using evolving synth pads and delicate felt piano arpeggios, evoking wonder and calm. Gradually transition around the 1:30 mark to subtle dread and unease, introducing low cello drones, sub bass pulses, and unsettling, soft metallic scrapes. Maintain a dark ethereal cinematic ambient style at 82 BPM. The three-note descending motif should appear subtly as the mood darkens. Background music bed. Instrumental only. No vocals. Seamless loopable 3-minute background track.",
+    "file": "generated_music/alchemist_seg1.mp3",
+    "bytes": 744609
+  },
+  {
+    "id": "seg2",
+    "title": "Cataclysmic Assault",
+    "text": "The oak door exploded into splinters. Emerald fire tore through the room, turning notes into ash. Caelum dove behind lead and stone while masonry thundered down around him, his pulse pounding like a trapped war drum inside roaring heat and smoke.",
+    "emotion": "Urgent Panic, Cataclysmic Destruction, Overwhelming Threat",
+    "bpm": 95,
+    "instrumentation": "Aggressive sub bass pulses, agitated low cello drones, distorted evolving synth pads, heavy abstract metallic percussion (like distant, pounding war drums), sharp fragmented metallic textures, occasional distorted felt piano impacts.",
+    "style": "Dark, chaotic, percussive, intense, atmospheric, maintaining the 'dark ethereal cinematic ambient' core but pushing into active destruction. Focus on low-end impact and textural aggression.",
+    "continuity_note": "This cue marks a sudden, violent shift from the previous calm, introducing intense percussive chaos and destructive textures. The suite's three-note descending motif is present, fragmented and distorted, embedded within the percussive impacts and synth textures, signifying the core theme under duress.",
+    "lyria_prompt": "Connected suite anchor: dark ethereal cinematic ambient, tempo around 82 BPM, shared palette evolving synth pads, felt piano, low cello drones, sub bass pulses, soft metallic textures, motif: three-note descending motif reappears in each cue. A seamless, loopable 3-minute instrumental cue. Dark, chaotic, and intensely percussive, reflecting cataclysmic destruction and urgent panic. Features aggressive sub bass pulses, agitated low cello drones, and distorted evolving synth pads creating a roaring, fiery atmosphere. Heavy, abstract metallic percussion drives a relentless, pounding rhythm at 95 BPM, punctuated by sharp, fragmented metallic textures. The suite's three-note descending motif is subtly woven into the percussive impacts and synth movements, distorted and urgent. Mix is wide, atmospheric, with restrained dynamics, emphasizing low-end impact and textural aggression without harsh highs, suitable for background. Instrumental only. No vocals. Seamless loopable 3-minute background track.",
+    "file": "generated_music/alchemist_seg2.mp3",
+    "bytes": 744609
+  },
+  {
+    "id": "seg3",
+    "title": "Ashen Aftermath",
+    "text": "He crawled through debris to the balcony and looked back at the blackened ribcage of his laboratory. A scorched page drifted through soot and rain and fell with a soft splash. The fire was dead, the enemy gone, and all that remained was charcoal air and an irreversible silence too heavy to break.",
+    "emotion": "Desolation, quiet grief, emptiness, profound silence, heavy despair",
+    "bpm": 48,
+    "instrumentation": "Low cello drones, sparse felt piano, evolving synth pads, subtle sub bass pulses, very soft metallic textures (like distant drips or faint echoes)",
+    "style": "Sparse, desolate, mournful, atmospheric, deeply quiet, reflective",
+    "continuity_note": "This cue marks a stark transition from the previous section's violent chaos to a profound, heavy silence of desolation and grief. The suite's three-note descending motif is present, played slowly and mournfully on the felt piano, almost dissolving into the vast, empty soundscape, signifying profound loss and the quiet despair that follows destruction. The destructive textures from the previous section are now absent, replaced by a deep, resonant stillness.",
+    "lyria_prompt": "Connected suite anchor: dark ethereal cinematic ambient, tempo around 82 BPM, shared palette evolving synth pads, felt piano, low cello drones, sub bass pulses, soft metallic textures, motif: three-note descending motif reappears in each cue. Dark ethereal cinematic ambient, 48 BPM. Profoundly desolate, mournful, and quiet. Sparse felt piano plays the three-note descending motif very slowly, almost dissolving into evolving synth pads and deep, sustained low cello drones. Sub bass pulses provide subtle weight. Occasional, very soft metallic textures like distant, wet drips or faint echoes. Focus on vast, empty spaces and heavy, irreversible silence. Seamless, loopable background music, restrained dynamics, wide stereo field. Instrumental only. 3-minute structure. Instrumental only. No vocals. Seamless loopable 3-minute background track.",
+    "file": "generated_music/alchemist_seg3.mp3",
+    "bytes": 744609
+  }
+]

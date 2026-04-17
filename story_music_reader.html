@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Story + Music Reader</title>
+  <style>
+    :root {
+      --bg: #f5f0e8;
+      --card: #fffaf3;
+      --ink: #2b241f;
+      --muted: #6e6258;
+      --accent: #7a4f2a;
+      --line: #e5d8c7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 15%, #fff5df 0%, transparent 35%),
+        radial-gradient(circle at 85% 20%, #f1e1c2 0%, transparent 30%),
+        linear-gradient(180deg, #f8f2e8 0%, #f2e9dc 100%);
+      min-height: 100vh;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(320px, 0.9fr);
+      gap: 18px;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(43, 36, 31, 0.06);
+    }
+
+    .stories { padding: 18px; }
+
+    h1 { margin: 0 0 8px; font-size: 1.8rem; letter-spacing: 0.2px; }
+
+    .sub { margin: 0 0 16px; color: var(--muted); }
+
+    .story {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      margin-bottom: 14px;
+      background: #fffdfa;
+    }
+
+    .story h2 { margin: 0 0 6px; font-size: 1.2rem; }
+
+    .mood { margin: 0 0 10px; color: var(--accent); font-size: 0.95rem; font-weight: 600; }
+
+    .story p { margin: 0 0 10px; line-height: 1.55; font-size: 1rem; }
+
+    .story button {
+      border: 0;
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .story button:hover { background: #5f3e22; }
+
+    .player {
+      position: sticky;
+      top: 16px;
+      align-self: start;
+      padding: 16px;
+      height: fit-content;
+    }
+
+    .now { margin: 0 0 10px; color: var(--muted); font-size: 0.95rem; }
+
+    .track { margin: 0 0 12px; font-size: 1.05rem; color: var(--ink); }
+
+    select {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      padding: 8px;
+      margin-bottom: 12px;
+      background: #fff;
+      font-size: 0.95rem;
+    }
+
+    audio { width: 100%; border-radius: 8px; margin-bottom: 12px; }
+
+    .meta { font-size: 0.9rem; color: var(--muted); line-height: 1.4; }
+
+    @media (max-width: 980px) {
+      .layout { grid-template-columns: 1fr; }
+      .player { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <main class="layout">
+    <section class="panel stories">
+      <h1>Story + Music Reader</h1>
+      <p class="sub">The player auto-switches as you scroll. Each segment uses a connected suite cue (shared motif + palette) generated from section emotion.</p>
+
+      <article class="story" data-track-id="generated_music/alchemist_seg1.mp3">
+        <h2>1. Golden Discovery to Violet Omen</h2>
+        <p class="mood">Serene wonder transitioning to subtle dread and unease | 82 BPM | Dark ethereal cinematic ambient with a clear two-part structure: initial calm and wonder, then a gradual descent into quiet tension and foreboding.</p>
+        <p>Caelum held the vial of liquid sunlight to the arched window, watching golden swirls turn in a slow, hypnotic waltz. The laboratory breathed lavender, parchment, and hard-earned calm. Then a shadow detached from the velvet drapes, and the gold did not fade, it curdled into bruised violet. The hum became a low vibration, and something sharp began scraping stone in the silence.</p>
+        <button type="button" data-track-id="generated_music/alchemist_seg1.mp3" data-label="Segment 1 - Golden Discovery to Violet Omen">Play This Segment</button>
+      </article>
+      <article class="story" data-track-id="generated_music/alchemist_seg2.mp3">
+        <h2>2. Cataclysmic Assault</h2>
+        <p class="mood">Urgent Panic, Cataclysmic Destruction, Overwhelming Threat | 95 BPM | Dark, chaotic, percussive, intense, atmospheric, maintaining the &#x27;dark ethereal cinematic ambient&#x27; core but pushing into active destruction. Focus on low-end impact and textural aggression.</p>
+        <p>The oak door exploded into splinters. Emerald fire tore through the room, turning notes into ash. Caelum dove behind lead and stone while masonry thundered down around him, his pulse pounding like a trapped war drum inside roaring heat and smoke.</p>
+        <button type="button" data-track-id="generated_music/alchemist_seg2.mp3" data-label="Segment 2 - Cataclysmic Assault">Play This Segment</button>
+      </article>
+      <article class="story" data-track-id="generated_music/alchemist_seg3.mp3">
+        <h2>3. Ashen Aftermath</h2>
+        <p class="mood">Desolation, quiet grief, emptiness, profound silence, heavy despair | 48 BPM | Sparse, desolate, mournful, atmospheric, deeply quiet, reflective</p>
+        <p>He crawled through debris to the balcony and looked back at the blackened ribcage of his laboratory. A scorched page drifted through soot and rain and fell with a soft splash. The fire was dead, the enemy gone, and all that remained was charcoal air and an irreversible silence too heavy to break.</p>
+        <button type="button" data-track-id="generated_music/alchemist_seg3.mp3" data-label="Segment 3 - Ashen Aftermath">Play This Segment</button>
+      </article>
+    </section>
+
+    <aside class="panel player">
+      <p class="now">Now reading with:</p>
+      <h3 class="track" id="trackLabel">Segment 1 - Golden Discovery to Violet Omen</h3>
+
+      <label for="trackSelect">Choose segment track</label>
+      <select id="trackSelect">
+        <option value="generated_music/alchemist_seg1.mp3">1) Segment 1 - Golden Discovery to Violet Omen</option>
+        <option value="generated_music/alchemist_seg2.mp3">2) Segment 2 - Cataclysmic Assault</option>
+        <option value="generated_music/alchemist_seg3.mp3">3) Segment 3 - Ashen Aftermath</option>
+      </select>
+
+      <audio id="bgAudio" controls loop preload="metadata">
+        <source src="generated_music/alchemist_seg1.mp3" type="audio/mpeg" />
+      </audio>
+
+      <p class="meta">
+        Source: Google Lyria generated clips from a section-aware prompt agent with a shared suite vibe.<br />
+        Note: Each section has its own loopable generated background track.
+      </p>
+    </aside>
+  </main>
+
+  <script>
+    const select = document.getElementById('trackSelect');
+    const audio = document.getElementById('bgAudio');
+    const label = document.getElementById('trackLabel');
+
+    const labelMap = {
+      'generated_music/alchemist_seg1.mp3': 'Segment 1 - Golden Discovery to Violet Omen',
+      'generated_music/alchemist_seg2.mp3': 'Segment 2 - Cataclysmic Assault',
+      'generated_music/alchemist_seg3.mp3': 'Segment 3 - Ashen Aftermath'
+    };
+
+    let currentTrackId = select.value;
+
+    function setTrack(trackId) {
+      if (!trackId || trackId === currentTrackId) {
+        return;
+      }
+      currentTrackId = trackId;
+      const wasPlaying = !audio.paused;
+      audio.src = trackId;
+      audio.load();
+      label.textContent = labelMap[trackId] || trackId;
+      select.value = trackId;
+      if (wasPlaying) {
+        audio.play().catch(() => {});
+      }
+    }
+
+    select.addEventListener('change', (e) => {
+      setTrack(e.target.value);
+    });
+
+    document.querySelectorAll('button[data-track-id]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        setTrack(btn.dataset.trackId);
+      });
+    });
+
+    const storySections = document.querySelectorAll('.story[data-track-id]');
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible.length > 0) {
+          const trackId = visible[0].target.dataset.trackId;
+          setTrack(trackId);
+        }
+      },
+      {
+        threshold: [0.45, 0.7],
+        rootMargin: '-8% 0px -35% 0px'
+      }
+    );
+
+    storySections.forEach((section) => observer.observe(section));
+  </script>
+</body>
+</html>
