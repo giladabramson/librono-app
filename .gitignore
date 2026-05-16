@@ -7,5 +7,9 @@ __pycache__/
 # Local logs
 *.log
 
+# Generated audio assets; keep manifests and source scripts, not the binary renders
+generated_music/*.mp3
+generated_music/*.wav
+
 # Legacy large dataset/repo snapshot (too large for normal Git push)
 archive/2026-03-30_legacy/MusicSem/
